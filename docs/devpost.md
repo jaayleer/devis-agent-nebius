@@ -3,7 +3,7 @@
 Track: Best Apps and Agents. Also eligible for Best Use of Tavily and Most Valuable Feedback.
 
 - Demo: https://devis-agent-nebius.vercel.app
-- Code: https://github.com/thibaudlepan77-svg/devis-agent-nebius (MIT)
+- Code: https://github.com/jaayleer/devis-agent-nebius (MIT)
 - New project, built from scratch during the submission period: the repository and its first commit date from 30 October 2026.
 
 ## Title

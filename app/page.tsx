@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { QuoteWorkbench } from "./QuoteWorkbench";
 
-const REPOSITORY_URL = "https://github.com/thibaudlepan77-svg/devis-agent-nebius";
+const REPOSITORY_URL = "https://github.com/jaayleer/devis-agent-nebius";
 
 const STEPS = [
   {
